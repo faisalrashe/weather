@@ -1,0 +1,66 @@
+.container{
+  background: linear-gradient(135deg ,blue , magenta );
+  padding: 10px 20px;
+  /* height: 70vh; */
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  border: 1px solid black;
+  border-radius: 30px;
+}
+.title{
+  text-align: center;
+}
+.search_bar{
+  height: 30px;
+  background-color: rgb(49, 47, 47);
+  border-radius: 30px;
+  padding-left: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.search_bar input{
+  border: none;
+  outline: none;
+  background-color: transparent;
+  height: 30px;
+}
+.search_bar button{
+  display: flex;
+  align-items: center;
+  background-color: magenta;
+  border-radius: 30px;
+  border: none;
+  /* outline: none; */
+  height: 30px;
+}
+.temp{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.temp p{
+  text-align: center;
+  font-size: 20px;
+  margin: 0px;
+  margin-bottom: 10px;
+}
+.extra_data{
+  display: flex;
+  justify-content: space-between;
+}
+.extra_data .humidity , .extra_data .wind{
+  display: flex;
+  width: 40%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.extra_data .humidity img , .extra_data .wind img{
+  height: 50px;
+  width: 50px;
+}
+.extra_data .humidity p , .extra_data .wind p{
+  text-align: center;
+}
